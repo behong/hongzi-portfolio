@@ -162,3 +162,24 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
   `\n</urlset>\n`;
 writeFileSync(SITE + '/sitemap.xml', xml);
 console.log(`sitemap: ${urls.length} urls`);
+
+// ── llms.txt 재생성 (AI 크롤러·답변 엔진용 색인) ──
+const oneLine = (s) => {
+  const t = String(s || '').replace(/\s+/g, ' ').trim();
+  const cut = t.split('. ')[0];
+  return (cut.length >= 40 ? cut : t).slice(0, 140);
+};
+const llms = `# HongSungIn — hongzi.us
+
+> 개인 포트폴리오이자 실측 기록 블로그. AI 영상 제작 도구(타입캐스트·ElevenLabs·Kling·Veo)의 요금과 상업 이용 조건, 유튜브 사연 채널 '지혜로운 조각들'의 운영 실측, 홈서버·자동매매 검증 기록을 직접 확인한 수치로 정리한다. 모든 글은 운영자 본인의 실측과 공식 출처를 근거로 한다.
+
+## 고정 페이지
+
+- [개인정보처리방침](${BASE}/privacy.html): 사이트의 개인정보 처리 방침
+
+## 글
+
+${POSTS.map((p) => `- [${p.title}](${BASE}/post/${p.id}.html): ${oneLine(p.summary)}`).join('\n')}
+`;
+writeFileSync(SITE + '/llms.txt', llms);
+console.log(`llms.txt: ${POSTS.length} posts`);
