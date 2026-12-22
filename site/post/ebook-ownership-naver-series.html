@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>내가 산 전자책은 정말 평생 내 것일까 — 드래곤볼 26만 원어치를 모으며 든 의문 — HongSungIn</title>
+    <meta name="description" content="네이버 시리즈에서 드래곤볼 풀컬러 단행본을 모으다 문득 든 의문. 소장 콘텐츠 서비스가 종료되면 구매일로부터 365일을 기준으로 남은 기간에 비례해 보상한다는 안내를 확인했다. 1년이 지나면 보상은 0원이다." />
+    <link rel="canonical" href="https://hongzi.us/post/ebook-ownership-naver-series.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="HongSungIn" />
+    <meta property="og:title" content="내가 산 전자책은 정말 평생 내 것일까 — 드래곤볼 26만 원어치를 모으며 든 의문" />
+    <meta property="og:description" content="네이버 시리즈에서 드래곤볼 풀컬러 단행본을 모으다 문득 든 의문. 소장 콘텐츠 서비스가 종료되면 구매일로부터 365일을 기준으로 남은 기간에 비례해 보상한다는 안내를 확인했다. 1년이 지나면 보상은 0원이다." />
+    <meta property="og:url" content="https://hongzi.us/post/ebook-ownership-naver-series.html" />
+    <meta property="og:image" content="https://hongzi.us/img/post-ebook-ownership-naver-series.webp" />
+    <meta property="article:published_time" content="2026-12-22" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="google-site-verification" content="TE_a5yGhqMM-wjQRCvo9Cc7LzAlbduAlwCKos1kQ6Qw" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf8f4;
+        --surface: #fffdfa;
+        --ink: #26231e;
+        --ink-soft: #4c4740;
+        --muted: #8a8378;
+        --line: #e7e1d6;
+        --line-soft: #efe9de;
+        --accent: #5d6f5c;
+        --accent-soft: #eef0ea;
+        --tag: #6d675c;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #161512;
+          --surface: #1d1c18;
+          --ink: #ece7db;
+          --ink-soft: #c9c2b2;
+          --muted: #9a927f;
+          --line: #2e2b24;
+          --line-soft: #26241f;
+          --accent: #a8bfa2;
+          --accent-soft: #23281f;
+          --tag: #a89f8c;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      .serif { font-family: "Noto Serif KR", "Pretendard Variable", serif; }
+      a { color: inherit; }
+      img { display: block; max-width: 100%; }
+
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+
+      /* ── header ─────────────────────────── */
+      header.site {
+        border-bottom: 1px solid var(--line-soft);
+        position: sticky; top: 0; z-index: 60;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      }
+      main section[id] { scroll-margin-top: 92px; }
+      .to-top {
+        position: fixed; right: 18px; bottom: 18px; z-index: 70;
+        width: 44px; height: 44px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+        font-size: 18px; line-height: 1; cursor: pointer;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+        opacity: 0; visibility: hidden; transform: translateY(6px);
+        transition: opacity 0.25s, visibility 0.25s, transform 0.25s;
+      }
+      .to-top.show { opacity: 1; visibility: visible; transform: none; }
+      .notes-fold > summary {
+        cursor: pointer; color: var(--muted); font-size: 14px; padding: 4px 0 2px;
+      }
+      .notes-fold > summary:hover { color: var(--ink); }
+      .notes-fold .notes { margin-top: 16px; }
+      .site-inner {
+        display: flex; align-items: baseline; justify-content: space-between;
+        gap: 16px; padding: 26px 0 22px;
+      }
+      .wordmark { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; }
+      .wordmark span { color: var(--muted); font-weight: 400; }
+      nav.main { display: flex; gap: 26px; }
+      nav.main a {
+        font-size: 14px; color: var(--ink-soft); text-decoration: none; letter-spacing: -0.01em;
+      }
+      nav.main a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--line); }
+
+      /* ── intro ──────────────────────────── */
+      .intro { padding: 72px 0 18px; max-width: 640px; }
+      .intro h1 {
+        font-size: 30px; font-weight: 500; line-height: 1.45; letter-spacing: -0.015em;
+        margin: 0 0 18px;
+      }
+      .intro p { margin: 0; color: var(--ink-soft); font-size: 16.5px; line-height: 1.85; }
+      .intro .where { margin-top: 22px; font-size: 14px; color: var(--muted); }
+      .intro .where strong { color: var(--ink-soft); font-weight: 600; }
+
+      /* ── filter ─────────────────────────── */
+      .filterbar {
+        display: flex; flex-wrap: wrap; gap: 6px 4px; align-items: center;
+        padding: 30px 0 8px; margin-top: 34px;
+        border-top: 1px solid var(--line-soft);
+      }
+      .filterbar button {
+        appearance: none; border: 0; background: none; cursor: pointer;
+        font: inherit; font-size: 14.5px; color: var(--muted);
+        padding: 6px 12px; border-radius: 999px;
+      }
+      .filterbar button:hover { color: var(--ink); }
+      .filterbar button[aria-pressed="true"] {
+        color: var(--ink); background: var(--accent-soft); font-weight: 600;
+      }
+      .filter-count { margin-left: auto; font-size: 13px; color: var(--muted); }
+
+      /* ── cards ──────────────────────────── */
+      .featured { padding: 28px 0 6px; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line-soft);
+        border-radius: 10px;
+        overflow: hidden;
+        text-decoration: none;
+        display: flex; flex-direction: column;
+        transition: border-color .18s ease;
+        cursor: pointer;
+      }
+      .card:hover { border-color: var(--line); }
+      .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .card .thumb { overflow: hidden; background: var(--accent-soft); }
+      .card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+      .card .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; }
+      .tag { font-size: 12.5px; color: var(--tag); letter-spacing: 0.01em; }
+      .card h3 {
+        margin: 0; font-size: 19px; font-weight: 600; line-height: 1.5; letter-spacing: -0.015em;
+      }
+      .card p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.7; }
+      .meta { margin-top: 4px; font-size: 12.5px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; }
+      .meta i { font-style: normal; color: var(--line); }
+      .more {
+        margin-top: 6px; font-size: 13.5px; font-weight: 600; color: var(--accent);
+        display: inline-flex; align-items: center; gap: 5px;
+      }
+      .card:hover .more { text-decoration: underline; text-underline-offset: 4px; }
+
+      .featured .card { flex-direction: row; }
+      .featured .thumb { flex: 1.25; min-height: 300px; }
+      .featured .thumb img { position: absolute; inset: 0; }
+      .featured .thumb { position: relative; }
+      .featured .body { flex: 1; justify-content: center; padding: 34px 36px; gap: 12px; }
+      .featured h3 { font-size: 25px; line-height: 1.45; }
+      .featured p { font-size: 15.5px; }
+
+      .grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 26px;
+        padding: 26px 0 10px;
+      }
+      .grid .thumb { aspect-ratio: 3 / 2; }
+      .grid .thumb img { height: 100%; }
+
+      .empty-note { display: none; padding: 40px 0; color: var(--muted); font-size: 15px; }
+
+      /* ── detail ─────────────────────────── */
+      .detail { padding: 44px 0 10px; max-width: 760px; }
+      .backlink {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-size: 14px; color: var(--ink-soft); text-decoration: none;
+        padding: 6px 0;
+      }
+      .backlink:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--line); }
+      .detail-head { margin: 26px 0 22px; }
+      .detail-head h2 {
+        margin: 10px 0 12px; font-size: 30px; font-weight: 600;
+        line-height: 1.4; letter-spacing: -0.02em;
+      }
+      .detail-hero { border-radius: 10px; overflow: hidden; border: 1px solid var(--line-soft); background: var(--accent-soft); }
+      .detail-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+      .post-fig { margin: 20px 0 6px; }
+      .post-fig img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line-soft); }
+      .post-fig figcaption { margin-top: 8px; font-size: 0.85em; opacity: 0.65; text-align: center; line-height: 1.5; }
+      .detail-body { padding: 10px 0 0; }
+      .detail-body section { margin-top: 34px; }
+      .detail-body h3 {
+        font-size: 18px; font-weight: 600; letter-spacing: -0.01em;
+        margin: 0 0 10px;
+      }
+      .detail-body p { margin: 0 0 12px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.85; }
+      .detail-body p.small { font-size: 13.5px; color: var(--muted); }
+      .detail-body ul { margin: 0 0 12px; padding-left: 20px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.85; }
+      .detail-body li { margin-bottom: 6px; }
+      .detail-body li::marker { color: var(--muted); }
+      .watchbox {
+        margin-top: 36px; padding: 18px 20px;
+        background: var(--accent-soft); border-radius: 10px;
+        font-size: 14.5px; color: var(--ink-soft); line-height: 1.75;
+      }
+      .watchbox strong { color: var(--ink); font-weight: 600; }
+      .watchbox a { color: var(--accent); font-weight: 600; text-decoration: none; }
+      .watchbox a:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .linklist { list-style: none; margin: 0; padding: 0; }
+      .linklist li {
+        padding: 13px 0; border-bottom: 1px solid var(--line-soft);
+        display: flex; flex-direction: column; gap: 2px; margin: 0;
+      }
+      .linklist li:last-child { border-bottom: 0; }
+      .linklist a {
+        font-weight: 600; font-size: 15.5px; color: var(--accent);
+        text-decoration: none; width: fit-content;
+      }
+      .linklist a:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .linklist .d { font-size: 14px; color: var(--ink-soft); line-height: 1.7; }
+      .detail-nav {
+        margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line-soft);
+        display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      }
+      .detail-nav a { font-size: 14px; color: var(--ink-soft); text-decoration: none; max-width: 46%; }
+      .detail-nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--line); }
+      .detail-nav .dir { display: block; font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+      .detail-nav .next { text-align: right; margin-left: auto; }
+
+      /* ── add content ────────────────────── */
+      .addgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 18px; }
+      .addstep h3 { font-size: 16px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
+      .addstep h3 .n { color: var(--accent); margin-right: 7px; font-variant-numeric: tabular-nums; }
+      .addstep p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.75; }
+      .tpl {
+        margin-top: 30px; border: 1px solid var(--line-soft); border-radius: 10px;
+        background: var(--surface); overflow: hidden;
+      }
+      .tpl-head {
+        display: flex; align-items: center; justify-content: space-between; gap: 14px;
+        padding: 13px 18px; border-bottom: 1px solid var(--line-soft);
+        font-size: 13.5px; color: var(--muted);
+      }
+      .tpl-head button {
+        appearance: none; border: 1px solid var(--line); background: var(--bg);
+        color: var(--ink); font: inherit; font-size: 13.5px; font-weight: 600;
+        padding: 6px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+      }
+      .tpl-head button:hover { border-color: var(--accent); color: var(--accent); }
+      .tpl pre {
+        margin: 0; padding: 18px; overflow-x: auto;
+        font-family: "Pretendard Variable", Pretendard, sans-serif;
+        font-size: 14.5px; line-height: 1.9; color: var(--ink-soft); white-space: pre-wrap;
+      }
+
+      /* ── notes list ─────────────────────── */
+      section.block { padding: 64px 0 8px; }
+      .block-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+      .block-head h2 { font-size: 21px; font-weight: 600; letter-spacing: -0.015em; margin: 0; }
+      .block-head p { margin: 0; font-size: 14px; color: var(--muted); }
+      .notes { border-top: 1px solid var(--line); }
+      .note {
+        display: grid; grid-template-columns: 108px 1fr auto; gap: 20px; align-items: baseline;
+        padding: 18px 4px; border-bottom: 1px solid var(--line-soft);
+      }
+      .note time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+      .note .t { font-size: 15.5px; font-weight: 550; }
+      .note .d { font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
+      .note .cat { font-size: 12.5px; color: var(--tag); white-space: nowrap; }
+
+      /* ── about ──────────────────────────── */
+      .about {
+        display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px;
+        padding: 66px 0 20px; margin-top: 56px;
+        border-top: 1px solid var(--line-soft);
+      }
+      .about h2 { font-size: 21px; font-weight: 600; letter-spacing: -0.015em; margin: 0 0 14px; }
+      .about p { margin: 0 0 12px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.85; }
+      .facts { margin: 0; padding: 0; list-style: none; }
+      .facts li {
+        display: flex; justify-content: space-between; gap: 18px;
+        padding: 11px 0; border-bottom: 1px solid var(--line-soft);
+        font-size: 14.5px;
+      }
+      .facts li:last-child { border-bottom: 0; }
+      .facts .k { color: var(--muted); white-space: nowrap; }
+      .facts .v { text-align: right; font-weight: 550; }
+
+      footer.site {
+        margin-top: 70px; border-top: 1px solid var(--line-soft);
+        padding: 30px 0 44px;
+        display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+        font-size: 13.5px; color: var(--muted);
+      }
+
+      .hidden { display: none !important; }
+
+      @media (max-width: 760px) {
+        .intro { padding: 48px 0 8px; }
+        .intro h1 { font-size: 25px; }
+        .featured .card { flex-direction: column; }
+        .featured .thumb { min-height: 0; aspect-ratio: 3 / 2; flex: none; }
+        .featured .body { padding: 22px; }
+        .featured h3 { font-size: 21px; }
+        .grid { grid-template-columns: 1fr; gap: 20px; }
+        .addgrid { grid-template-columns: 1fr; gap: 20px; }
+        .detail { padding-top: 30px; }
+        .detail-head h2 { font-size: 24px; }
+        .detail-nav a { max-width: 100%; }
+        .detail-nav .next { text-align: left; margin-left: 0; }
+        .about { grid-template-columns: 1fr; gap: 30px; padding-top: 48px; }
+        .note { grid-template-columns: 1fr; gap: 2px; }
+        .note .cat { order: -1; }
+        .site-inner { flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px 0 16px; }
+        .wordmark { font-size: 17px; }
+        nav.main { gap: 20px; flex-wrap: wrap; }
+        nav.main a { font-size: 13.5px; }
+        .filter-count { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .card { transition: none; }
+      }
+    
+      .detail-head h1 { margin: 10px 0 12px; font-size: 30px; font-weight: 600; line-height: 1.4; letter-spacing: -0.02em; }
+      .postfoot { border-top: 1px solid var(--line-soft); margin-top: 44px; padding: 22px 0 36px; font-size: 13.5px; color: var(--muted); }
+      .postfoot a { color: var(--ink-soft); text-decoration: none; }
+      .postfoot a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"내가 산 전자책은 정말 평생 내 것일까 — 드래곤볼 26만 원어치를 모으며 든 의문","description":"네이버 시리즈에서 드래곤볼 풀컬러 단행본을 모으다 문득 든 의문. 소장 콘텐츠 서비스가 종료되면 구매일로부터 365일을 기준으로 남은 기간에 비례해 보상한다는 안내를 확인했다. 1년이 지나면 보상은 0원이다.","image":["https://hongzi.us/img/post-ebook-ownership-naver-series.webp"],"datePublished":"2026-12-22","author":{"@type":"Person","name":"HongSungIn","url":"https://hongzi.us/"},"mainEntityOfPage":"https://hongzi.us/post/ebook-ownership-naver-series.html"}</script>
+  <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LJ6Q1XBCL7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LJ6Q1XBCL7');
+    </script>
+      <meta name="google-adsense-account" content="ca-pub-4973471145275269">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4973471145275269" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <article class="detail">
+        <a class="backlink" href="/#posts">← 글 목록으로</a>
+        <div class="detail-head">
+          <span class="tag">생각 · 전자책 소장</span>
+          <h1 class="serif">내가 산 전자책은 정말 평생 내 것일까 — 드래곤볼 26만 원어치를 모으며 든 의문</h1>
+          <div class="meta">2026. 12. 22<i>·</i>생각 · 디지털 콘텐츠 소유권</div>
+        </div>
+        <div class="detail-hero"><img src="/img/post-ebook-ownership-naver-series.webp" alt="영구 소장이라더니 1년 지나면 보상 0원이라는 제목 카드" /></div>
+        <div class="detail-body">
+        <section>
+          <h3>드래곤볼 26권을 모으다가</h3>
+          <p>요즘 어린 시절의 추억을 되찾는 재미에 빠져 네이버 시리즈에서 드래곤볼 풀컬러 단행본을 한 권씩 모으고 있다.</p>
+          <p>어느덧 인조인간 셀편까지 26권을 모았다. 현재 정가 기준으로 계산해 보니 무려 21만 3,200원어치다. 마인 부우편까지 모두 구매하면 총 26만 2,400원이다.</p>
+          <p>그런데 문득 한 가지 의문이 생겼다.</p>
+          <p>내가 구매한 전자책은 정말 평생 내 것일까?</p>
+        </section>
+        <section>
+          <h3>1. 과거에 경험했던 전자책 서비스 종료</h3>
+          <p>예전에 KT에서 운영하던 전자책 서비스를 이용한 적이 있다. 그런데 어느 날 서비스가 종료됐다.</p>
+          <p>찾아보니 2014년 KT는 수익성을 이유로 올레e북 사업을 중단하고 바로북으로 서비스를 이관했다. 당시 구매한 도서가 제대로 이전되지 않아 피해를 호소하는 소비자들도 있었다.</p>
+          <p>대기업이라고 해서 모든 서비스를 영원히 운영하는 것은 아니었던 것이다.</p>
+        </section>
+        <section>
+          <h3>2. 네이버 시리즈가 서비스를 종료한다면?</h3>
+          <p>궁금해서 네이버 시리즈의 공식 고객센터를 찾아봤다.</p>
+          <p>그런데 예상보다 충격적인 내용이 있었다.</p>
+          <p>회사의 책임 있는 사유로 소장 콘텐츠의 서비스가 종료되는 경우, 구매일로부터 365일을 기준으로 남은 기간에 비례해 보상한다는 것이다.</p>
+          <ul>
+            <li>구매 30일 후 서비스 종료 — 보상 약 92%</li>
+            <li>구매 180일 후 서비스 종료 — 보상 약 51%</li>
+            <li>구매 270일 후 서비스 종료 — 보상 약 26%</li>
+            <li>구매 365일 경과 후 서비스 종료 — 보상 0%</li>
+            <li>구매 3년 후 서비스 종료 — 보상 0%</li>
+            <li>구매 10년 후 서비스 종료 — 보상 0%</li>
+          </ul>
+        </section>
+        <section>
+          <h3>1년이 지나면 보상 0원</h3>
+          <p>현재 안내대로라면 내가 수십만 원을 들여 구매한 전자책도 구매한 지 1년이 지난 후 서비스가 종료되면 보상받지 못한다.</p>
+          <p>물론 실제 서비스 종료 시 별도의 보상이나 다른 플랫폼으로의 이전이 이루어질 수도 있다. 그러나 그것이 사전에 보장된 것은 아니다.</p>
+        </section>
+        <section>
+          <h3>3. 전자책 소장은 진정한 소장일까?</h3>
+          <p>종이책과 전자책을 비교해 보자.</p>
+          <ul>
+            <li>실물 소유 — 종이책 가능 / 전자책 불가능</li>
+            <li>중고 판매 — 종이책 가능 / 전자책 불가능</li>
+            <li>타인에게 양도 — 종이책 가능 / 전자책 불가능</li>
+            <li>자녀에게 상속 — 종이책 가능 / 전자책 불가능</li>
+            <li>판매 회사 폐업 후 이용 — 종이책 가능 / 전자책 보장되지 않음</li>
+            <li>물리적 보관 공간 — 종이책 필요 / 전자책 불필요</li>
+            <li>휴대성 — 종이책 낮음 / 전자책 높음</li>
+          </ul>
+        </section>
+        <section>
+          <h3>사실상 무기한 이용권</h3>
+          <p>전자책은 분명 편리하다. 수백 권의 책을 태블릿 하나에 담을 수 있고, 언제 어디서든 읽을 수 있다.</p>
+          <p>하지만 소비자가 구매하는 것은 책 자체가 아니라 해당 플랫폼에서 책을 읽을 수 있는 권리에 가깝다.</p>
+          <p>영구 소장이라는 표현과 달리 사실상 서비스가 존속하는 동안의 무기한 이용권인 셈이다.</p>
+        </section>
+        <section>
+          <h3>4. 그런데 가격은 왜 종이책과 비슷할까?</h3>
+          <p>전자책 역시 저작권료, 번역비, 편집비, 유통 수수료, 서버 운영비 등이 발생한다.</p>
+          <p>하지만 종이책과 달리 추가 판매에 따른 인쇄비와 재고 관리비, 배송비는 발생하지 않는다.</p>
+          <p>특히 이미 제작이 완료된 오래된 만화는 추가 판매에 필요한 비용이 상대적으로 적을 것이다.</p>
+          <p>그럼에도 소비자는 종이책과 비슷한 가격을 지불하면서 소유권 측면에서는 더 많은 제약과 위험을 감수해야 한다.</p>
+          <p>이 부분이 상당히 아쉽다.</p>
+        </section>
+        <section>
+          <h3>5. 전자책 소비자를 보호할 제도가 필요하다</h3>
+          <p>전자책 시장이 더욱 성장하려면 다음과 같은 제도도 고민해 볼 필요가 있다고 생각한다.</p>
+          <ul>
+            <li>플랫폼 종료 시 구매한 콘텐츠를 다른 플랫폼으로 이전할 수 있는 제도</li>
+            <li>서비스 종료 이후에도 구매한 작품을 열람할 수 있는 기술적 장치</li>
+            <li>장기 소장 구매자를 위한 실질적인 보상 기준</li>
+            <li>구매 단계에서 소장 권리의 제한을 명확하게 안내하는 제도</li>
+            <li>종이책과 차별화된 합리적인 전자책 가격 정책</li>
+          </ul>
+        </section>
+        <section>
+          <h3>마치며</h3>
+          <p>당장 네이버 시리즈가 사라질 것이라고 생각하지는 않는다.</p>
+          <p>다만 디지털 콘텐츠를 구매하는 소비자라면 자신이 어떤 권리를 구매하는지 정확하게 알 필요가 있다.</p>
+          <p>어린 시절 좋아했던 만화를 다시 모으며 추억을 되찾고 있지만, 언젠가 그 추억마저 플랫폼의 사업 결정에 따라 사라질 수 있다고 생각하니 씁쓸하다.</p>
+          <p>우리는 전자책을 소유하고 있는 것일까, 아니면 소유하고 있다고 믿고 있는 것일까?</p>
+          <p>※ 2026년 12월 네이버 시리즈 고객센터에 공개된 환급 정책을 기준으로 작성했으며, 모든 전자책 플랫폼의 정책이 동일하다는 의미는 아니다.</p>
+        </section>
+        <section>
+          <h3>출처 · 바로가기</h3>
+          <ul class="linklist">
+            <li><a href="https://help.naver.com/service/5629/contents/14634" target="_blank" rel="noopener">네이버 시리즈 고객센터 — 서비스 종료에 따른 소장 콘텐츠 환급 기준</a> <span class="d">365일 기준 비례 보상 안내 원문</span></li>
+            <li><a href="https://www.yna.co.kr/view/AKR20261127030000518" target="_blank" rel="noopener">연합뉴스 팩트체크 — '소장'으로 산 디지털 콘텐츠, 서비스 종료돼도 볼 수 있나</a> <span class="d">네이버웹툰·네이버시리즈 365일 기준 보상 확인</span></li>
+            <li><a href="https://www.inews24.co.kr/view/wrlted/848668" target="_blank" rel="noopener">아이뉴스24 — KT미디어허브 전자책 사업 종료 (2014.09.15.)</a> <span class="d">올레e북 사업 중단 보도</span></li>
+            <li><a href="https://www.mk.co.kr/news/business/6599441" target="_blank" rel="noopener">매경이코노미 — KT 전자책 서비스 종료 후 이용자 불만 (2015.03.02.)</a> <span class="d">이관 과정 이용자 피해 보도</span></li>
+          </ul>
+        </section>
+        </div>
+      <nav class="detail-nav" aria-label="다른 글">
+        <a class="next" href="/post/character-license-royalty.html"><span class="dir">다음 글</span>피죤 위 포켓몬, 로열티는 얼마일까 — 캐릭터 하나로 세계에서 돈 버는 법</a>
+      </nav>
+      </article>
+      <footer class="postfoot">© 2026 HongSungIn · <a href="/">hongzi.us 홈으로</a> · <a href="/privacy.html">개인정보처리방침</a></footer>
+    </div>
+    <button type="button" class="to-top" id="toTop" aria-label="맨 위로">↑</button>
+    <script>
+      (function () {
+        var b = document.getElementById('toTop');
+        if (!b) return;
+        function f() { b.classList.toggle('show', window.scrollY > 600); }
+        window.addEventListener('scroll', f, { passive: true });
+        f();
+        b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      })();
+    </script>
+  </body>
+</html>
