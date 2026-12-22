@@ -8,6 +8,7 @@
 
 ## 글
 
+- [피죤 위 포켓몬, 로열티는 얼마일까 — 캐릭터 하나로 세계에서 돈 버는 법](https://hongzi.us/post/character-license-royalty.html): 건조기용 섬유유연제에서 포켓몬 캐릭터가 그려진 피죤 제품을 발견했다. 국내 기업이 일본 캐릭터를 제품에 사용하면 로열티를 얼마나 지급하는 것일까. 캐릭터 산업과 추억 소비에 대한 생각 기록.
 - [유튜브 파트너 재신청 버튼이 날짜가 지나도 안 열릴 때 — 하루 뒤 아침에 열렸다](https://hongzi.us/post/youtube-partner-reapply-button.html): 화면에 적힌 재신청 가능일이 돼도 버튼이 비활성일 수 있다. 그날 두 번 확인해도 안 열렸고 다음 날 아침에야 열려 제출됐다. 날짜만 보고 그날 안에 끝내려 하지 말고 다음 날 아침까지 여유를 잡는 게 맞다.
 - [윈도우 작업 스케줄러 창 깜박임, 완전히 없애는 법 — 숨김 실행 런처](https://hongzi.us/post/windows-task-scheduler-hidden.html): 작업 스케줄러로 스크립트를 돌리면 검은 창이 한 프레임 깜박인다. -WindowStyle Hidden으로도 안 없어진다. wscript 런처를 거치면 창이 아예 뜨지 않는다. 실제로 예약 작업들을 이 방식으로 바꿔 쓰고 있는 기록이다.
 - [카카오 채널 사업자 인증 반려, 같은 날 승인받은 법 — '연관성 확인 불가' 해결 기록](https://hongzi.us/post/kakao-channel-business-verify.html): 카카오톡 채널 사업자 인증을 신청했다가 '사업자-채널 연관성 확인 불가'로 반려됐다
