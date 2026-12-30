@@ -166,6 +166,11 @@
       .grid .thumb img { height: 100%; }
 
       .empty-note { display: none; padding: 40px 0; color: var(--muted); font-size: 15px; }
+      .post-links { list-style: none; margin: 0; padding: 0; }
+      .post-links li { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line-soft); align-items: baseline; }
+      .post-links time { flex: 0 0 92px; color: var(--muted); font-size: 13.5px; }
+      .post-links a { color: var(--ink); text-decoration: none; font-size: 15.5px; line-height: 1.5; }
+      .post-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
       /* ── detail ─────────────────────────── */
       .detail { padding: 44px 0 10px; max-width: 760px; }
@@ -337,7 +342,6 @@
         <a class="wordmark" href="#" id="homeLink">HongSungIn</a>
         <nav class="main" aria-label="주요 메뉴">
           <a href="#posts">글</a>
-          <a href="#add">글 추가</a>
           <a href="#notes">기록</a>
           <a href="#about">소개</a>
         </nav>
@@ -373,40 +377,62 @@
 
         <!-- 카드 그리드 -->
         <section class="grid" id="grid" aria-label="글 목록"></section>
-        <p class="empty-note" id="emptyNote">이 카테고리에는 아직 글이 없습니다.</p>
+        <p class="empty-note" id="emptyNote"></p>
 
-        <!-- 콘텐츠 추가 -->
-        <section class="block" id="add">
+        <!-- 전체 글 목록 (정적 링크 · 생성기가 갱신) -->
+        <section class="block" id="all-posts">
           <div class="block-head">
-            <h2>콘텐츠 추가하기</h2>
-            <p>새 영상이나 조사 글을 올리고 싶을 때</p>
+            <h2>전체 글</h2>
+            <p>날짜순 전체 목록</p>
           </div>
-          <div class="addgrid">
-            <div class="addstep">
-              <h3><span class="n">1</span>말로 추가하기</h3>
-              <p>가장 쉬운 방법입니다. 대화에서 “새 글 올려줘”라고 하고 제목과 링크만 알려주면, 목록 카드와 상세 페이지가 한 번에 만들어집니다. 영상은 유튜브 주소를, 조사 글은 본문이나 참고한 페이지를 함께 주면 됩니다.</p>
-            </div>
-            <div class="addstep">
-              <h3><span class="n">2</span>상세 페이지는 한 세트</h3>
-              <p>이 사이트의 글은 전부 하나의 목록에서 그려집니다. 글 하나가 추가되면 목록 카드, 카테고리 필터, 상세 화면이 자동으로 따라오고, 조사 글은 본문과 출처 링크까지 상세 페이지 안에 들어갑니다. 별도 페이지를 따로 만들거나 호스팅을 나눌 필요가 없습니다.</p>
-            </div>
-            <div class="addstep">
-              <h3><span class="n">3</span>양식으로 보내기</h3>
-              <p>아래 양식을 복사해 채워서 보내면, 적은 그대로 카드와 상세 페이지에 반영됩니다. 비어 있는 항목은 비워 둬도 됩니다.</p>
-            </div>
-          </div>
-          <div class="tpl">
-            <div class="tpl-head">
-              <span>새 글 추가 양식</span>
-              <button type="button" id="copyTpl">양식 복사</button>
-            </div>
-            <pre id="tplText">새 글 추가해줘
-제목:
-카테고리: (마음·삶 / 영상 / 리서치 / 기록 중 하나)
-링크: (유튜브 영상 주소나 참고 페이지)
-한 줄 소개:
-상세에 넣을 내용: (제작 뒷이야기, 조사 결과, 출처 등)</pre>
-          </div>
+          <ul class="post-links">
+<!-- POST-LINKS:START -->
+            <li><time datetime="2026-12-29">2026. 12. 29</time><a href="/post/health-food-cooling-off.html">무료 체험이라더니 건강식품 계약서 — 방문판매 청약철회 14일, 날짜부터 확인하세요</a></li>
+            <li><time datetime="2026-12-22">2026. 12. 22</time><a href="/post/ebook-ownership-naver-series.html">내가 산 전자책은 정말 평생 내 것일까 — 드래곤볼 26만 원어치를 모으며 든 의문</a></li>
+            <li><time datetime="2026-12-22">2026. 12. 22</time><a href="/post/character-license-royalty.html">피죤 위 포켓몬, 로열티는 얼마일까 — 캐릭터 하나로 세계에서 돈 버는 법</a></li>
+            <li><time datetime="2026-12-21">2026. 12. 21</time><a href="/post/youtube-partner-reapply-button.html">유튜브 파트너 재신청 버튼이 날짜가 지나도 안 열릴 때 — 하루 뒤 아침에 열렸다</a></li>
+            <li><time datetime="2026-12-18">2026. 12. 18</time><a href="/post/windows-task-scheduler-hidden.html">윈도우 작업 스케줄러 창 깜박임, 완전히 없애는 법 — 숨김 실행 런처</a></li>
+            <li><time datetime="2026-12-15">2026. 12. 15</time><a href="/post/kakao-channel-business-verify.html">카카오 채널 사업자 인증 반려, 같은 날 승인받은 법 — '연관성 확인 불가' 해결 기록</a></li>
+            <li><time datetime="2026-12-11">2026. 12. 11</time><a href="/post/windows11-explorer-nav-cleanup.html">윈도우 11 파일 탐색기 왼쪽 정리하기 — 자주 쓰는 폴더 하나만 남기는 법</a></li>
+            <li><time datetime="2026-12-05">2026. 12. 05</time><a href="/post/mudang-fraud-prevention.html">&quot;집안에 우환이 있다&quot;는 말, 그 다음이 문제입니다 — 무당 사기 예방법</a></li>
+            <li><time datetime="2026-12-04">2026. 12. 04</time><a href="/post/kakao-together-heart.html">카카오같이가치 하트 응원, 한 번에 끝내는 도우미를 만들었다 — EXE 하나로 무료 공개</a></li>
+            <li><time datetime="2026-12-02">2026. 12. 02</time><a href="/post/autosamnix-hub.html">증권사 3사 API를 하나로 묶었다 — 자동매매 중계 서버 Hub 구성 기록</a></li>
+            <li><time datetime="2026-12-01">2026. 12. 01</time><a href="/post/hotdeal-channel.html">오늘 가장 싼 핫딜 링크 — 매일 고르는 최저가 핫딜 채널</a></li>
+            <li><time datetime="2026-11-30">2026. 11. 30</time><a href="/post/youtube-watchtime-4000.html">유튜브 수익화 4,000시간, 구독자보다 먼저 찼다 — 사연 채널 실측 기록</a></li>
+            <li><time datetime="2026-11-30">2026. 11. 30</time><a href="/post/tts-cost-compare.html">사연 롱폼 1편, AI 음성 비용은 얼마일까 — 타입캐스트·ElevenLabs 실측 비교</a></li>
+            <li><time datetime="2026-11-30">2026. 11. 30</time><a href="/post/typecast-commercial-use.html">타입캐스트 무료 플랜, 유튜브 수익화에 써도 될까 — 상업 이용 조건 직접 확인</a></li>
+            <li><time datetime="2026-11-25">2026. 11. 25</time><a href="/post/juicer-blender-compare.html">건강주스 하나 만들려다, 착즙기와 블렌더 사이에서 멈췄다</a></li>
+            <li><time datetime="2026-11-23">2026. 11. 23</time><a href="/post/rsi2-backtest-verify.html">승률 70%라는 그 매매법, 깐깐하게 다시 계산해봤다</a></li>
+            <li><time datetime="2026-11-19">2026. 11. 19</time><a href="/post/wisdomjogak.html">지혜로운 조각들 — 돈과 생활을 지켜주는 사연 드라마 채널</a></li>
+            <li><time datetime="2026-11-19">2026. 11. 19</time><a href="/post/spacex-anthropic-ipo.html">공모가로 산 사람만 벌었다 — 스페이스X 5개월 성적표로 읽는 앤트로픽 상장</a></li>
+            <li><time datetime="2026-11-19">2026. 11. 19</time><a href="/post/youtube-data-note.html">구독자 736명 사연 드라마 채널의 데이터 노트 — 유입이 멈추는 구조와 구독 전환 장치</a></li>
+            <li><time datetime="2026-11-19">2026. 11. 19</time><a href="/post/codex-full-access.html">Codex에 도커까지 맡기는 법 — /permissions에서 Full Access 켜기</a></li>
+            <li><time datetime="2026-11-17">2026. 11. 17</time><a href="/post/brandt-cramer-kell.html">역크레이머로 돈 벌 수 있을까 — 유명 트레이더 3명의 공개 콜을 전부 채점해봤다</a></li>
+            <li><time datetime="2026-11-17">2026. 11. 17</time><a href="/post/minervini-posts-verify.html">그의 말을 따라 사면 돈을 벌까 — 미너비니 공개글 1년치, SPY로 전수 검증해봤다</a></li>
+            <li><time datetime="2026-11-16">2026. 11. 16</time><a href="/post/youtube-partner-apply.html">유튜브 파트너 프로그램 첫 단계 신청 기록 — 시청 시간 4,000시간을 넘기고, 남은 건 구독자 305명</a></li>
+            <li><time datetime="2026-11-10">2026. 11. 10</time><a href="/post/us-cpi-guide.html">CPI가 뭔데 나스닥이 흔들리나 — 오늘 밤 미국 10월 CPI 읽는 법</a></li>
+            <li><time datetime="2026-11-09">2026. 11. 09</time><a href="/post/auto-trading-miss-loss.html">자동매매, 놓치고 물린 하루 — 미체결 2번과 종가 손실 2건</a></li>
+            <li><time datetime="2026-11-09">2026. 11. 09</time><a href="/post/rdp-brute-force-defense.html">집 서버 RDP 무차별 대입을 발견한 날 — 닫고, 좁히고, 감시를 달기까지</a></li>
+            <li><time datetime="2026-11-06">2026. 11. 06</time><a href="/post/cloudflare-home-server.html">Cloudflare 하나로 집 서버 사이트 굴리기 — 터널·Pages·Workers·R2 활용과 정리 기록</a></li>
+            <li><time datetime="2026-11-05">2026. 11. 05</time><a href="/post/nasdaq-inverse-lesson.html">나스닥 급반등에 흔들린 하루, 인버스 투자에서 배운 것</a></li>
+            <li><time datetime="2026-11-04">2026. 11. 04</time><a href="/post/bnf-first-trade.html">자동매매 첫 실전 체결 — 첫 표본은 패배였다</a></li>
+            <li><time datetime="2026-11-04">2026. 11. 04</time><a href="/post/split-buy-backtest.html">물타기 vs 불타기 — 12년 데이터로 해부한 분할매수</a></li>
+            <li><time datetime="2026-10-31">2026. 10. 31</time><a href="/post/longform-pivot.html">쇼츠에서 롱폼으로 — 수익 구조를 보고 바꾼 채널 방향</a></li>
+            <li><time datetime="2026-10-30">2026. 10. 30</time><a href="/post/semiconductor.html">삼성전자·SK하이닉스, 역대급 실적에도 주가가 불안한 이유</a></li>
+            <li><time datetime="2026-10-27">2026. 10. 27</time><a href="/post/ai-trading.html">AI 트레이딩의 세계 — AI로 매매하는 사람들은 실제로 무엇을 하나</a></li>
+            <li><time datetime="2026-10-25">2026. 10. 25</time><a href="/post/ai-video-halt.html">움직이는 영상을 멈춘 이유 — 5초 테스트는 통과했는데, 완성본은 무서웠다</a></li>
+            <li><time datetime="2026-10-24">2026. 10. 24</time><a href="/post/kakao-automation.html">카카오톡 체결 메시지 자동 수집 프로젝트</a></li>
+            <li><time datetime="2026-10-24">2026. 10. 24 공개</time><a href="/post/jeongyakyong-pilot.html">39세에 죄인이 된 천재 — 정약용이 유배지에서 500권을 쓴 이유를 심리학으로 읽다</a></li>
+            <li><time datetime="2026-10-22">2026. 10. 22 공개</time><a href="/post/compilation.html">60대 70대가 가장 많이 울었다 — 구독자가 뽑은 감동 사연 4개 연속듣기</a></li>
+            <li><time datetime="2026-10-22">2026. 10. 22</time><a href="/post/ace-seo.html">새로 만든 홈페이지, 검색에 잡히게 만들기 — 자이에이스 부동산 사이트 SEO 1차 작업 기록</a></li>
+            <li><time datetime="2026-10-20">2026. 10. 20</time><a href="/post/old-couple.html">오래된 부부의 숨은 사랑</a></li>
+            <li><time datetime="2026-10-21">2026. 10. 21</time><a href="/post/seedance.html">씨댄스급 AI 영상 모델 비교</a></li>
+            <li><time datetime="2026-10-12">2026. 10. 12</time><a href="/post/schopenhauer.html">쇼펜하우어의 행복론</a></li>
+            <li><time datetime="2026-10-22">2026. 10. 22</time><a href="/post/fpv.html">웹 FPV 드론 시뮬레이터 조사</a></li>
+            <li><time datetime="2026-10-12">2026. 10. 12</time><a href="/post/fool.html">바보처럼 살고 있나요? 정신 번쩍 드는 이야기</a></li>
+            <li><time datetime="2026-10-12">2026. 10. 12 제정</time><a href="/post/standards.html">제작 기준서 — 좋은 영상을 매번 같은 품질로</a></li>
+<!-- POST-LINKS:END -->
+          </ul>
         </section>
 
         <!-- 기록 -->
@@ -432,7 +458,7 @@
               <li><span class="k">채널</span><span class="v">지혜로운 조각들 (@지조각)</span></li>
               <li><span class="k">주력 포맷</span><span class="v">감동 사연 롱폼 · 추출 쇼츠</span></li>
               <li><span class="k">업로드</span><span class="v">롱폼 수·토 19:00 · 추출 쇼츠 18:00</span></li>
-              <li><span class="k">구독자</span><span class="v">435명 (2026. 10. 26 기준)</span></li>
+              <li><span class="k">구독자</span><span class="v">920명 (2026. 12. 29 기준)</span></li>
               <li><span class="k">강한 포맷</span><span class="v">감동/가족 스토리형</span></li>
             </ul>
           </div>
@@ -447,6 +473,30 @@
           <details class="notes-fold">
             <summary>기록 펼치기</summary>
             <div class="notes">
+            <div class="note">
+              <time datetime="2026-12-29">2026. 12. 29</time>
+              <div>
+                <div class="t">건강식품 방문판매 청약철회 제도 글 게시</div>
+                <div class="d">계약서를 받은 날부터 14일, 내용증명 발송일 효력, 반품비 사업자 부담까지 방문판매법 조문으로 확인해 정리했다.</div>
+              </div>
+              <span class="cat">제도 · 소비자 보호</span>
+            </div>
+            <div class="note">
+              <time datetime="2026-12-22">2026. 12. 22</time>
+              <div>
+                <div class="t">전자책 소장권·캐릭터 라이선스 글 2편 게시</div>
+                <div class="d">네이버 시리즈 소장 콘텐츠의 365일 비례 보상 안내와, 캐릭터 로열티·추억 소비에 대한 생각을 직접 쓴 글로 올렸다.</div>
+              </div>
+              <span class="cat">생각</span>
+            </div>
+            <div class="note">
+              <time datetime="2026-12-21">2026. 12. 21</time>
+              <div>
+                <div class="t">유튜브 파트너 재신청 기록 게시</div>
+                <div class="d">재신청 가능일이 지나도 버튼이 열리지 않던 현상과 다음 날 아침 열린 경과를 실측으로 남겼다.</div>
+              </div>
+              <span class="cat">기록 · 채널</span>
+            </div>
             <div class="note">
               <time datetime="2026-11-19">2026. 11. 19</time>
               <div>
@@ -3807,7 +3857,7 @@
           });
           featuredEl.classList.toggle('hidden', !!featuredEl.querySelector('.card.hidden'));
           if (count) count.textContent = '글 ' + visible + '편';
-          if (empty) empty.style.display = visible === 0 ? 'block' : 'none';
+          if (empty) { empty.textContent = visible === 0 ? '선택한 카테고리의 글이 없습니다.' : ''; empty.style.display = visible === 0 ? 'block' : 'none'; }
         }
         buttons.forEach(function (btn) {
           btn.addEventListener('click', function () {

@@ -183,3 +183,17 @@ ${POSTS.map((p) => `- [${p.title}](${BASE}/post/${p.id}.html): ${oneLine(p.summa
 `;
 writeFileSync(SITE + '/llms.txt', llms);
 console.log(`llms.txt: ${POSTS.length} posts`);
+
+// ── index.html 정적 전체 글 목록 갱신 (크롤러가 JS 없이 글 링크를 잡도록) ──
+const linkLis = POSTS.map((p) => {
+  const d = isoDate(p.meta && p.meta[0]);
+  return `            <li><time datetime="${d || ''}">${esc((p.meta && p.meta[0]) || '')}</time><a href="/post/${p.id}.html">${esc(p.title)}</a></li>`;
+}).join('\n');
+const injected = indexHtml.replace(
+  /<!-- POST-LINKS:START -->[\s\S]*?<!-- POST-LINKS:END -->/,
+  `<!-- POST-LINKS:START -->\n${linkLis}\n<!-- POST-LINKS:END -->`
+);
+if (injected !== indexHtml) {
+  writeFileSync(SITE + '/index.html', injected);
+  console.log(`index.html static post links: ${POSTS.length}`);
+}
